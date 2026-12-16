@@ -95,7 +95,7 @@ of a special topic, which will be announced in advance.
 -   2026-11-25 - Cancelled (Thanksgiving)
 -   2026-12-02 - Machine Learning (Ian Ross + Tony Gitter)
 -   2026-12-09 - Town Hall
--   2026-12-16 - Network Monitoring (Shawn McKee)
+-   2026-12-16 - [Network Monitoring](https://docs.google.com/presentation/d/1kUt0ORTzL1CPLRXnSoDNhp8-7kOCjeS-jmRLUzzb1JY/edit?usp=sharing) (Shawn McKee)
 -   2026-12-23 - Cancelled (Christmas)
 -   2026-12-30 - Cancelled (New Years)
 -   2027-01-06 - Campus Services (Tim Cartwright)
